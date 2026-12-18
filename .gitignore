@@ -15,7 +15,3 @@ wheels/
 
 # Virtual environments
 .venv/
-
-# Personal prep artifacts (defense-in-depth; kept outside repo)
-*_Interview_Prep/
-*.pdf
