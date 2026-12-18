@@ -1,0 +1,21 @@
+# Environment variables / API secrets (NEVER commit)
+.env
+.env.*
+!.env.example
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+*.pyc
+.pytest_cache/
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+
+# Personal prep artifacts (defense-in-depth; kept outside repo)
+*_Interview_Prep/
+*.pdf

@@ -1,0 +1,39 @@
+{
+  "price": {
+    "rows": 131,
+    "latest_index": "2026-12-18 14:00:00+09:00"
+  },
+  "apify": [
+    {
+      "url": "https://finance.naver.com/item/board.naver?code=005930",
+      "pageTitle": "삼성전자 - Npay 증권",
+      "htmlLen": 102142,
+      "rowCount": 0,
+      "rows": [],
+      "#error": false,
+      "#debug": {
+        "requestId": "y4Z8QSKPin95TYq",
+        "url": "https://finance.naver.com/item/board.naver?code=005930",
+        "loadedUrl": "https://stock.naver.com/domestic/stock/005930/discussion",
+        "method": "GET",
+        "retryCount": 0,
+        "errorMessages": [],
+        "statusCode": 200
+      }
+    }
+  ],
+  "exa": [
+    {
+      "title": "Why is Samsung Electronics stock sliding today? By Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-samsung-electronics-stock-sliding-today-93CH-5094328"
+    },
+    {
+      "title": "China's AI giants are pushing to scale back memory chip deals with Samsung (005930 KS) and SK Hynix (000660 KS), The Information reports | Newsquawk",
+      "url": "https://www.newsquawk.com/headlines/chinas-ai-giants-are-pushing-to-scale-back-memory-chip-deals-with-samsung-005930-ks-and-sk-hynix-000660-ks-the-information-reports"
+    },
+    {
+      "title": "Why is Samsung Electronics stock rallying today? By Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-samsung-electronics-stock-rallying-today-93CH-5091541"
+    }
+  ]
+}

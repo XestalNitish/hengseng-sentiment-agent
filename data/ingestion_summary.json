@@ -1,0 +1,117 @@
+{
+  "reference_utc": "2026-12-18T21:28:13.505988+00:00",
+  "cutoff_utc": "2026-12-08T21:28:13.505988+00:00",
+  "lookback_days": 10,
+  "counts": {
+    "raw_total": 1972,
+    "dropped_aastocks_lang_dup": 71,
+    "validated_total": 1901,
+    "flagged_spam_or_noise": 156,
+    "outside_lookback": 321,
+    "flagged_duplicate_text": 17,
+    "exa_titles_cleaned": 18
+  },
+  "model_csv_rows": 1537,
+  "by_ticker": {
+    "000660.KS": {
+      "total": 346,
+      "clean_in_window": 314,
+      "sources": {
+        "naver_hot": 3,
+        "naver": 298,
+        "naver_news": 1,
+        "daum_news": 5,
+        "exa": 7
+      }
+    },
+    "005380.KS": {
+      "total": 349,
+      "clean_in_window": 221,
+      "sources": {
+        "naver_hot": 3,
+        "naver": 202,
+        "daum_news": 8,
+        "exa": 8
+      }
+    },
+    "005930.KS": {
+      "total": 351,
+      "clean_in_window": 318,
+      "sources": {
+        "naver_hot": 3,
+        "naver": 296,
+        "naver_news": 1,
+        "daum_news": 10,
+        "exa": 8
+      }
+    },
+    "035420.KS": {
+      "total": 341,
+      "clean_in_window": 305,
+      "sources": {
+        "naver_hot": 3,
+        "naver": 295,
+        "exa": 7
+      }
+    },
+    "035720.KS": {
+      "total": 345,
+      "clean_in_window": 215,
+      "sources": {
+        "naver": 201,
+        "naver_hot": 3,
+        "daum_news": 4,
+        "exa": 7
+      }
+    },
+    "0700.HK": {
+      "total": 34,
+      "clean_in_window": 33,
+      "sources": {
+        "aastocks_en": 20,
+        "aastocks_tc": 6,
+        "exa": 7
+      }
+    },
+    "1211.HK": {
+      "total": 34,
+      "clean_in_window": 34,
+      "sources": {
+        "aastocks_en": 20,
+        "aastocks_tc": 6,
+        "exa": 8
+      }
+    },
+    "1810.HK": {
+      "total": 30,
+      "clean_in_window": 30,
+      "sources": {
+        "aastocks_en": 20,
+        "aastocks_tc": 2,
+        "exa": 8
+      }
+    },
+    "3690.HK": {
+      "total": 37,
+      "clean_in_window": 33,
+      "sources": {
+        "aastocks_tc": 9,
+        "aastocks_en": 16,
+        "exa": 8
+      }
+    },
+    "9988.HK": {
+      "total": 34,
+      "clean_in_window": 34,
+      "sources": {
+        "aastocks_en": 20,
+        "aastocks_tc": 6,
+        "exa": 8
+      }
+    }
+  },
+  "files": {
+    "validated_jsonl": "data\\validated_posts.jsonl",
+    "model_csv": "data\\model_posts.csv"
+  }
+}
