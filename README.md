@@ -27,7 +27,7 @@ Built as the AI Agents Developer internship assessment for **CrowdWisdomTrading*
 | **Anti-Leakage Design** | Explicit KST/HKT → UTC, date-only Exa `+24h` shift, strict causal `merge_asof(direction="forward")`, `300` post-close posts isolated, purged chronological walk-forward CV + inner-CV tuning |
 | **Best `1h (n+1)` ML Model** | `excess_target_ridge__sent_only`: **`0.9898%` Price RMSE** vs `0.9897%` naive (Return RMSE **skill `+0.0005`**, `IC = +0.0477`, `AUC = 0.5265`); `excess_target_ridge__price_plus_full` hit **`AUC = 0.5349`** |
 | **Best `3h` / `6h` Exploration** | `3h` `rf__price_plus_full`: **`AUC = 0.5619`**; `6h` `excess_target_ridge__price_plus_full`: **`AUC = 0.4995`** (vs raw-return Ridge `0.3507`) |
-| **Interactive Deliverable** | Self-contained [`reports/report.html`](reports/report.html) (`1.15 MB`, 6 base64-embedded PNGs, sortable/filterable HKEX & KRX leaderboards) |
+| **Interactive Deliverable** | Self-contained `reports/report.html` (`1.15 MB`, 6 base64-embedded PNGs, sortable/filterable HKEX & KRX leaderboards — generated locally via `main.py`, gitignored to keep repo language stats 100% Python) |
 
 ---
 
@@ -197,7 +197,7 @@ hengseng-sentiment-agent/
 │   ├── next_bar_forecast.csv            # Experimental n+1 (1h) forecast & +/-1x OOS RMSE band
 │   └── ingestion_summary.json           # Run audit counts & per-ticker source breakdown
 └── reports/
-    ├── report.html                      # Self-contained interactive report (6 base64 PNGs, ~1.15 MB)
+    ├── report.html                      # Generated locally (gitignored to keep GitHub Languages 100% Python)
     ├── metrics.json                     # Full 1h/3h/6h metrics, multi-family comparison, collinearity audit
     ├── feature_ic.csv                   # Univariate Spearman IC (with collinearity annotations)
     ├── excess_return_ic.csv             # Raw vs same-bar 5-stock basket excess return IC
@@ -290,7 +290,7 @@ Every validated row records `match_type` (`direct_board: 1,434`, `keyword: 68`, 
 
 ## Current Per-Ticker Snapshot
 
-Ranked within each exchange by `social_mentions` descending (interactive re-sorting available in [`reports/report.html`](reports/report.html)):
+Ranked within each exchange by `social_mentions` descending (interactive re-sorting available in locally generated `reports/report.html`):
 
 | Exch | Ticker | Asset | Close | Mentions (`in`/`AH`) | W. Sent | Direction | Position* | S1 / Pivot / R1 | RSI-14 | VolZ | Divergence Badge |
 |---|---|---|---:|---:|---:|---|---|---|---:|---:|---|
@@ -378,7 +378,7 @@ Purged chronological walk-forward (`Dec 9–18, 2026`, inner chronological CV tu
 
 ## Visual Diagnostics
 
-All 6 charts below are also base64-embedded inside the self-contained [`reports/report.html`](reports/report.html).
+All 6 charts below are also base64-embedded inside the locally generated, self-contained `reports/report.html`.
 
 | Sentiment Overview | Price vs 6-Bar Sentiment Timeline |
 |---|---|
@@ -423,4 +423,4 @@ All 6 charts below are also base64-embedded inside the self-contained [`reports/
 - **CrowdWisdomTrading Submission Checklist (`gilad@crowdwisdomtrading.com`):**
   - Push repo to GitHub/GitLab and verify `git status` shows **no `.env` and no personal PDFs**.
   - Email repository link + **`APIFY_TOKEN`**, **`EXA_API_KEY`**, and Actor ID **`apify/cheerio-scraper`** privately in the email body *(Tavily not used — used Exa.ai + Apify)*.
-  - Optionally attach the self-contained [`reports/report.html`](reports/report.html) for one-click review.
+  - Optionally attach the locally generated, self-contained `reports/report.html` for one-click review.

@@ -1,0 +1,5 @@
+# Exclude generated HTML reports and lock/data artifacts from GitHub Linguist language stats
+reports/*.html linguist-generated=true
+reports/**/*.html linguist-generated=true
+data/*.html linguist-generated=true
+uv.lock linguist-generated=true

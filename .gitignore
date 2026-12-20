@@ -15,3 +15,8 @@ wheels/
 
 # Virtual environments
 .venv/
+
+# Generated HTML reports & scratch HTML dumps (rebuilt locally via `uv run python main.py`)
+reports/*.html
+reports/runs/**/*.html
+data/*.html
